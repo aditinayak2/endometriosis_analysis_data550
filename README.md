@@ -33,3 +33,15 @@ This runs the analysis scripts and generates `Endometriosis_Analysis.html`.
 ## Data Source
 
 [Synthetic Endometriosis Dataset](https://www.kaggle.com/datasets/michaelanietie/endometriosis-dataset)
+
+## Package Environment
+
+This project uses `renv` to keep track of the R packages and their versions.
+
+To install the packages needed for this project, run the following command in the terminal from the project directory:
+
+```bash
+make install
+```
+
+This will install the same package versions used to create the report.
