@@ -45,3 +45,47 @@ make install
 ```
 
 This will install the same package versions used to create the report.
+
+## Running the Report Using Docker
+
+### Building the Docker Image
+
+To build the Docker image locally, run the following command from the main project directory:
+
+```bash
+docker build -t aditinayak2/endometriosis_analysis .
+```
+
+The Docker image includes R, the required system dependencies, and the R packages specified in `renv.lock`.
+
+### DockerHub Image
+
+The Docker image is publicly available at:
+
+https://hub.docker.com/r/aditinayak2/endometriosis_analysis
+
+To download the image, run:
+
+```bash
+docker pull aditinayak2/endometriosis_analysis
+```
+
+### Generating the Report Using Docker
+
+Make sure Docker is running before executing the following commands.
+
+For Mac/Linux:
+
+```bash
+make docker-run
+```
+
+For Windows (using Git Bash):
+
+```bash
+make docker-run-windows
+```
+
+These commands create a local `report` directory if it does not already exist, run the Docker container, and mount the directory to retrieve the generated report.
+
+The completed report will be saved as `report/Endometriosis_Analysis.html`.

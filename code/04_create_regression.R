@@ -1,6 +1,7 @@
 here::i_am("code/04_create_regression.R")
 
 library(gtsummary)
+library(broom.helpers)
 data<- read.csv(here::here("data", "structured_endometriosis_data.csv"))
 
 endo_model <- glm(
